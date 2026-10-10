@@ -1,0 +1,51 @@
+{
+  "crazing": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "inclusion": {
+    "precision": 0.9722222222222222,
+    "recall": 0.9722222222222222,
+    "f1-score": 0.9722222222222222,
+    "support": 36.0
+  },
+  "patches": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "pitted_surface": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "rolled-in_scale": {
+    "precision": 1.0,
+    "recall": 1.0,
+    "f1-score": 1.0,
+    "support": 36.0
+  },
+  "scratches": {
+    "precision": 0.9722222222222222,
+    "recall": 0.9722222222222222,
+    "f1-score": 0.9722222222222222,
+    "support": 36.0
+  },
+  "accuracy": 0.9907407407407407,
+  "macro avg": {
+    "precision": 0.9907407407407408,
+    "recall": 0.9907407407407408,
+    "f1-score": 0.9907407407407408,
+    "support": 216.0
+  },
+  "weighted avg": {
+    "precision": 0.9907407407407407,
+    "recall": 0.9907407407407407,
+    "f1-score": 0.9907407407407407,
+    "support": 216.0
+  }
+}

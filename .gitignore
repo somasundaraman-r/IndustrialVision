@@ -1,0 +1,33 @@
+﻿# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Local datasets
+data/
+*.zip
+
+# Generated experiment outputs (publish approved evaluation artifacts only)
+outputs/*
+!outputs/finetune/
+outputs/finetune/*
+!outputs/finetune/metrics.json
+!outputs/finetune/classification_report.json
+!outputs/finetune/confusion_matrix.png
+!outputs/finetune/training_curves.png
+!outputs/finetune/training_history.csv
+!outputs/finetune/data_split.csv
+
+# Local backup scripts
+src/finetune_before_group_split.py
+src/train_backup.py
+
+# Editor and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+!outputs/finetune/best_resnet18.pth
